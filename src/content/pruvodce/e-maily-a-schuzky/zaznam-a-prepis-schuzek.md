@@ -1,19 +1,19 @@
 ---
 title: Jak dostat záznam a přepis schůzky přímo do CRM
-description: Přepis a shrnutí schůzky se v Twenty uloží ke klientovi samy — z nahrávacího asistenta Twenty, z Microsoft Teams nebo z nástroje, který už používáte (Fireflies, Fathom, Granola). Co z toho firma má a co je k tomu potřeba.
+description: Přepis a shrnutí schůzky se v Twenty uloží ke klientovi samy — z nahrávacího asistenta Twenty, z Microsoft Teams, Google Meet nebo z nástroje, který už používáte (Fireflies, Fathom, Granola). Co z toho firma má a co je k tomu potřeba.
 vMenu: Záznam a přepis schůzek
 poradi: 2
-overeno: 2026-11-13
-verzeTwenty: '2.58'
+overeno: 2026-11-30
+verzeTwenty: '2.65'
 temata: [komunikace, ai]
 funkce: [nahravani-schuzek, zapisniky-schuzek, posta-kalendar, ai-krok-automatizace]
-zdroje: [gh-vydani, twenty-vydani, github-public-call-recorder, github-public-teams, github-public-fathom, github-public-granola, github-public-fireflies]
+zdroje: [gh-vydani, twenty-vydani, github-public-call-recorder, github-public-teams, github-public-fathom, github-public-granola, github-public-fireflies, gh-app-meet, gh-pr-31315, github-twenty-v2-61-0, github-twenty-v2-63-0]
 ---
 
 **Twenty ukládá přepis a shrnutí schůzky jako samostatný záznam navázaný na událost v kalendáři,
 a tím i na klienta, kontaktní osobu a obchodní případ.** Přepis pořídí buď nahrávací asistent
-Twenty, nebo ho Twenty převezme z nástroje, který ve firmě už máte — Microsoft Teams, Fireflies,
-Fathom nebo Granola.
+Twenty, nebo ho Twenty převezme z nástroje, který ve firmě už máte — Microsoft Teams, Google Meet,
+Fireflies, Fathom nebo Granola.
 
 Výsledek je stejný: co se na schůzce řeklo a dohodlo, je v CRM u klienta, ne v něčím notebooku.
 
@@ -36,17 +36,23 @@ Výsledek je stejný: co se na schůzce řeklo a dohodlo, je v CRM u klienta, ne
 Každá zaznamenaná schůzka je v Twenty záznam schůzky s přepisem (kdo co řekl) a shrnutím.
 Když je ke schůzce událost v připojeném kalendáři, záznam se k ní připojí a přes účastníky
 se dostane ke klientovi. Na kartě klienta, kontaktní osoby i obchodního případu pak může být
-přehled posledních zaznamenaných schůzek. Možnosti jsou čtyři:
+přehled posledních zaznamenaných schůzek. Možností je pět:
 
 - **Nahrávací asistent Twenty** (od verze 2.17). Sám se připojí ke schůzkám z kalendáře,
   které mají odkaz na Google Meet, Zoom, Microsoft Teams, Webex nebo GoTo Meeting. Uloží
   video nebo zvuk, přepis a shrnutí od AI. V Zoomu, Google Meet a Teams na začátku napíše
   do chatu schůzky, že nahrává — text si upravíte. U jednotlivé schůzky ho vypnete, pro celou
-  firmu pozastavíte jedním přepínačem. Pro hovory, ve kterých se střídají jazyky, jde přepis
-  přepnout na specializovanou službu.
+  firmu pozastavíte jedním přepínačem. Od verze 2.63 si každý v nastavení vybere, které jeho
+  schůzky se nahrávají — všechny, jen interní, jen s lidmi mimo firmu, nebo žádné. Pro hovory,
+  ve kterých se střídají jazyky, jde přepis přepnout na specializovanou službu.
 - **Microsoft Teams** (od verze 2.51). Přepisy schůzek z Teams se uloží do Twenty a AI k nim
   napíše shrnutí. Platí pro pracovní účty a schůzky, které jste svolali; přenáší se přepis,
   ne zvuk a video. Přístup k přepisům musí povolit správce Microsoft 365.
+- **Google Meet** (od verze 2.61). Aplikace Meet převezme z Googlu přepis, poznámky Gemini
+  i nahrávku a připojí je k události v kalendáři; schůzce bez poznámek Gemini napíše shrnutí AI.
+  Přepisy a nahrávky ale Google pořizuje jen v placených tarifech a rozhoduje tarif toho, kdo
+  schůzku svolal: Google Workspace Business Standard a vyšší nebo Google AI Pro a Ultra.
+  V Business Starter a v bezplatném Gmailu nevznikne nic, co by šlo převzít.
 - **Fireflies** (od verze 2.7) a **Fathom** (od verze 2.38). Přepisy a shrnutí se z nich
   ukládají do Twenty, z Fathomu i seznam dohodnutých kroků a nahrávka. Fathom po připojení
   načte posledních 31 dní.

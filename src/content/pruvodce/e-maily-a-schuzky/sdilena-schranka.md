@@ -73,7 +73,8 @@ Návody výrobce jsou v [dokumentaci k e-mailovým kanálům](https://docs.twent
 (česky zatím není).
 
 Twenty navíc připravuje týmovou schránku, ve které s konverzacemi pracují kolegové společně
-s AI asistentkou Adou. Ve verzi 2.58 je za přepínačem, stav najdete v přehledu níže.
+s AI asistentkou Adou. Od verze 2.61 je ve zkušebním provozu, který si správce může zapnout;
+stav najdete v přehledu níže.
 
 :::poznamka[Ilustrační příklad]{ton="info"}
 

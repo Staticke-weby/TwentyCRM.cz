@@ -3,11 +3,11 @@ title: Jak dostat e-maily a schůzky ke klientovi do CRM bez přepisování
 description: Twenty se připojí k poště a kalendáři každého uživatele a e-maily i schůzky s klienty ukládá k jejich kartě samo. Gmail a Microsoft 365, Seznam a další přes IMAP, sdílená schránka info@ — co se ukládá a co zůstane soukromé.
 vMenu: E-maily a kalendář
 poradi: 1
-overeno: 2026-11-13
-verzeTwenty: '2.58'
+overeno: 2026-11-30
+verzeTwenty: '2.65'
 temata: [komunikace]
 funkce: [posta-kalendar, sdilena-schranka, ai-chat]
-zdroje: [docs-posta, twenty-capabilities-mailbox, twenty-capabilities-calendar, twenty-capabilities-email-channels, docs-server-nastaveni, twenty-vydani]
+zdroje: [docs-posta, twenty-capabilities-mailbox, twenty-capabilities-calendar, twenty-capabilities-email-channels, docs-server-nastaveni, twenty-vydani, gh-pr-31579, gh-pr-31407, github-twenty-v2-64-1, github-twenty-v2-65-0]
 ---
 
 **Twenty se připojí k poště a kalendáři každého uživatele a e-maily i schůzky s klienty ukládá
@@ -52,8 +52,9 @@ z obchodního případu uloží k němu.
 
 **Co zůstává mimo:**
 
-- **pošta mezi kolegy** — e-maily, kde jsou všichni ze stejné domény, se ve výchozím nastavení
-  neukládají (správce to může pro celou firmu zapnout),
+- **pošta a schůzky mezi kolegy** — e-maily a od verze 2.65 i schůzky, kde jsou všichni ze stejné
+  domény, se ve výchozím nastavení neukládají (správce to může pro celou firmu zapnout),
+- opakované schůzky z Google Kalendáře dál než 90 dní dopředu (od verze 2.65),
 - hromadné adresy a distribuční seznamy,
 - složky, které vyřadíte, a pokud si to nastavíte, soukromé události z kalendáře.
 
@@ -61,7 +62,9 @@ Připojit jde skutečnou schránku, ne alias — adresu, která poštu jen přep
 Pošta z aliasu se ukládá přes hlavní schránku a z ověřeného aliasu jde z Twenty i odesílat.
 
 Ze záznamu se dá rovnou jednat: odpovědět na e-mail, napsat nový nebo naplánovat schůzku.
-Událost vznikne přímo v připojeném kalendáři a je navázaná na klienta, od kterého jste začali.
+Od verze 2.64.1 nabídne vlákno s více lidmi i **Odpovědět všem** a schůzka může být opakovaná —
+denně, týdně, měsíčně nebo ročně. Událost vznikne přímo v připojeném kalendáři a je navázaná
+na klienta, od kterého jste začali.
 
 **Sdílená schránka info@ nebo servis@** se dá připojit dvěma způsoby. Buď jako běžná schránka
 jednoho z uživatelů, nebo — od verze 2.4 — přeposíláním do takzvaného e-mailového kanálu, bez

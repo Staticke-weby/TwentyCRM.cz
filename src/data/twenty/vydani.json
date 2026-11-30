@@ -2,6 +2,227 @@
   "_popis": "Registr vydání Twenty od v1.15 (leden 2026); skript twenty:vydani hlídá nová vydání od v2.0. Nová vydání: npm run twenty:vydani (-- --zapis). zmeny = česky, co vydání firmě přineslo (jen podstatné), funkce = id z funkce.json (řetězec nebo seznam) — z toho se skládá historie funkce. zpracovano = kdy člověk vydání prošel (null = čeká). Výchozí stav 2.0–2.57.1 podle rešerše docs/vyzkum/2026-11-12-twenty-schopnosti-a-vydani.md. Vydání 1.15–1.23 doplněna 2026-11-20 podle twenty.com/releases, seznamů změn na GitHubu a přepínačů v kódu (FeatureFlagKey).",
   "vydani": [
     {
+      "verze": "2.65.0",
+      "datum": "2026-11-27",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.65.0",
+      "zmeny": [
+        {
+          "co": "Interní schůzky (jen mezi kolegy) se do CRM neimportují — přepínač zrušen; opakované schůzky z Google Kalendáře jen 90 dní dopředu",
+          "funkce": "posta-kalendar"
+        },
+        {
+          "co": "Na kartě se skryjí části a záložky, které člen nesmí číst",
+          "funkce": [
+            "role-opravneni",
+            "rozvrzeni-karty"
+          ]
+        },
+        {
+          "co": "Připnuté pole v seznamu",
+          "funkce": "pohledy"
+        },
+        {
+          "co": "E-mail odeslaný z Twenty má jako autora odesílatele",
+          "funkce": "posta-kalendar"
+        },
+        {
+          "co": "LinkedIn a WhatsApp naimportují historii konverzací samy",
+          "funkce": [
+            "linkedin",
+            "whatsapp"
+          ]
+        },
+        {
+          "co": "Po nahrané schůzce shrnutí s úkoly do týmové schránky a nabídka připravit navazující úkoly nebo e-mail (týmová schránka je zkušební funkce)",
+          "funkce": [
+            "nahravani-schuzek",
+            "ada-tymova-schranka"
+          ]
+        },
+        {
+          "co": "Počítaná pole a souhrny založí i AI chat a MCP (za přepínačem)",
+          "funkce": "vzorce"
+        },
+        {
+          "co": "Přílohy v AI chatu a v přímých zprávách",
+          "funkce": [
+            "ai-chat",
+            "ada-tymova-schranka"
+          ]
+        },
+        {
+          "co": "Asistent v Teams ukazuje, že odpovídá; bot v Telegramu odpovídá na dotazy",
+          "funkce": "teams"
+        }
+      ],
+      "zpracovano": "2026-11-30"
+    },
+    {
+      "verze": "2.64.1",
+      "datum": "2026-11-27",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.64.1",
+      "zmeny": [
+        {
+          "co": "Odpovědět všem u e-mailového vlákna s více příjemci",
+          "funkce": "posta-kalendar"
+        },
+        {
+          "co": "Opakovaná událost v kalendáři založená z Twenty (Google, Microsoft, CalDAV)",
+          "funkce": "posta-kalendar"
+        },
+        {
+          "co": "Agent jde vyzkoušet tlačítkem Test přímo z jeho stránky",
+          "funkce": "ai-agenti"
+        },
+        {
+          "co": "Přílohy zpráv se ukládají pro všechny — přepínač zrušen",
+          "funkce": "posta-kalendar"
+        },
+        {
+          "co": "Vzorový soubor pro import se v Excelu otevře se správnou češtinou",
+          "funkce": "import-export"
+        },
+        {
+          "co": "Rychlé hledání (Cmd+K) nabídne i dotaz na AI",
+          "funkce": "ai-chat"
+        },
+        {
+          "co": "Počítaná pole: výpočet na serveru, filtr, řazení a souhrny navázaných záznamů (za přepínačem)",
+          "funkce": "vzorce"
+        },
+        {
+          "co": "Pravidla přístupu přes navázaný záznam bez přepínače",
+          "funkce": "smer-pristupove-skupiny"
+        },
+        {
+          "co": "Chat s asistentem v Microsoft Teams je v kódu bez přepínače, zapíná ho správce; výrobce ho v popisu aplikace zatím neuvádí",
+          "funkce": "teams"
+        },
+        {
+          "co": "Aplikace Telegram s propojením účtu"
+        }
+      ],
+      "zpracovano": "2026-11-30"
+    },
+    {
+      "verze": "2.63.0",
+      "datum": "2026-11-24",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.63.0",
+      "zmeny": [
+        {
+          "co": "Sloupce se souhrnem: počet, součet nebo průměr navázaných záznamů a vybrané navázané záznamy přímo v tabulce (zkušební funkce)",
+          "funkce": "souhrnne-sloupce"
+        },
+        {
+          "co": "Záznam schůzek: každý člen si vybere, které schůzky se nahrávají — všechny, interní, s klienty, nebo žádné",
+          "funkce": "nahravani-schuzek"
+        },
+        {
+          "co": "Aplikace WhatsApp: připojení QR kódem, konverzace u osob podle telefonního čísla",
+          "funkce": "whatsapp"
+        },
+        {
+          "co": "LinkedIn: import jen vybraných konverzací; výrobce aplikaci účtuje 7 USD měsíčně za připojený účet",
+          "funkce": "linkedin"
+        },
+        {
+          "co": "Sloupec tabulky může mít vlastní popisek, volby výběrového pole popis",
+          "funkce": [
+            "pohledy",
+            "vlastni-zaznamy"
+          ]
+        },
+        {
+          "co": "Záznam, který člen nesmí číst, ukáže „Stránka není dostupná“ místo prázdného formuláře; kanban nepustí přetažení karty bez oprávnění",
+          "funkce": "role-opravneni"
+        },
+        {
+          "co": "Pravidla, kdo vidí které záznamy, umí podmínku „vazba je prázdná / není prázdná“",
+          "funkce": "jen-sve-zaznamy"
+        },
+        {
+          "co": "Výrazy s funkcemi (když, spojit text…) jako první krok k počítaným polím",
+          "funkce": "vzorce"
+        },
+        {
+          "co": "Profil ukazuje připojené aplikace a k čemu mají přístup",
+          "funkce": "mcp-server"
+        }
+      ],
+      "zpracovano": "2026-11-30"
+    },
+    {
+      "verze": "2.62.0",
+      "datum": "2026-11-23",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.62.0",
+      "zmeny": [
+        {
+          "co": "Oprava z v2.61: členům bez oprávnění k aplikacím se vrátily do menu Firmy, Lidé, Obchodní případy a další",
+          "funkce": "role-opravneni"
+        },
+        {
+          "co": "Zrušen stav běhu automatizace „Nezahájeno“ — napojené systémy, které ho čtou, je potřeba upravit",
+          "funkce": "zaznam-behu-automatizace"
+        },
+        {
+          "co": "Reakce emoji v přímých zprávách (zkušební funkce)",
+          "funkce": "ada-tymova-schranka"
+        }
+      ],
+      "zpracovano": "2026-11-30"
+    },
+    {
+      "verze": "2.61.0",
+      "datum": "2026-11-22",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.61.0",
+      "zmeny": [
+        {
+          "co": "Na kartě záznamu jde tabulku navázaných záznamů filtrovat a řadit — třeba jen otevřené obchodní případy klienta",
+          "funkce": "rozvrzeni-karty"
+        },
+        {
+          "co": "Každý běh automatizace se zařadí hned, bez dřívějšího omezení počtu běhů",
+          "funkce": "automatizace"
+        },
+        {
+          "co": "Pohled jde seřadit podle pole navázaného záznamu",
+          "funkce": "pohledy"
+        },
+        {
+          "co": "Rozepsaná odpověď na e-mail vydrží obnovení stránky",
+          "funkce": "posta-kalendar"
+        },
+        {
+          "co": "Aplikace Google Meet: přepisy, poznámky Gemini a záznamy schůzek u klienta (podle tarifu Google); Granola i s účtem každého člena",
+          "funkce": "zapisniky-schuzek"
+        },
+        {
+          "co": "Připojení účtů aplikací (LinkedIn, Fathom, Teams) v předvolbách aplikací pro všechny — dřív za přepínačem",
+          "funkce": "linkedin"
+        },
+        {
+          "co": "Týmová schránka mezi zkušebními funkcemi, které si zapne správce, s upozorněním v prohlížeči",
+          "funkce": [
+            "ada-tymova-schranka",
+            "schvaleni-clovekem"
+          ]
+        },
+        {
+          "co": "Připojení MCP serverů jiných systémů v nastavení AI (za přepínačem)",
+          "funkce": "mcp-klient"
+        },
+        {
+          "co": "Pravidla, kdo vidí které záznamy: pole, které role nesmí číst, nejde použít ve filtru ani řazení",
+          "funkce": "jen-sve-zaznamy"
+        },
+        {
+          "co": "Opakované schůzky z Google Kalendáře se importují jen 90 dní dopředu (za přepínačem, pro všechny od v2.65)",
+          "funkce": "posta-kalendar"
+        }
+      ],
+      "zpracovano": "2026-11-30"
+    },
+    {
       "verze": "2.59.0",
       "datum": "2026-11-16",
       "url": "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.59.0",
@@ -978,16 +1199,145 @@
       "zpracovano": "2026-11-12"
     },
     {
-      "verze": "1.15.0",
-      "datum": "2026-01-08",
-      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.15.0",
+      "verze": "1.23.0",
+      "datum": "2026-04-20",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.23.0",
       "zmeny": [
         {
-          "co": "U záznamu je vidět, kdo ho naposledy upravil"
+          "co": "Hledání v nabídce polí a při přidávání sloupce",
+          "funkce": "pohledy"
         },
         {
-          "co": "U hotové nástěnky jde změnit pole, podle kterého se karty dělí do sloupců",
+          "co": "Návrat rozvržení karty na výchozí a ikony záložek (za přepínačem, pro všechny od v2.0)",
+          "funkce": "rozvrzeni-karty"
+        }
+      ],
+      "zpracovano": "2026-11-20"
+    },
+    {
+      "verze": "1.22.4",
+      "datum": "2026-04-17",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.22.4",
+      "zmeny": [
+        {
+          "co": "Tabulka záznamů jako část dashboardu",
+          "funkce": "dashboardy"
+        },
+        {
+          "co": "Dlouhý text jako samostatná část karty (za přepínačem, pro všechny od v2.0)",
+          "funkce": "rozvrzeni-karty"
+        }
+      ],
+      "zpracovano": "2026-11-20"
+    },
+    {
+      "verze": "1.21.0",
+      "datum": "2026-04-09",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.21.0",
+      "zmeny": [
+        {
+          "co": "Odpověď na e-mail přímo z detailu konverzace v Twenty",
+          "funkce": "posta-kalendar"
+        },
+        {
+          "co": "AI jako zkušební funkce, kterou si zapne správce",
+          "funkce": "ai-chat"
+        }
+      ],
+      "zpracovano": "2026-11-20"
+    },
+    {
+      "verze": "1.20.0",
+      "datum": "2026-03-31",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.20.0",
+      "zmeny": [
+        {
+          "co": "Vlastní postranní nabídka: položky, složky, odkazy a oblíbené na jednom místě"
+        },
+        {
+          "co": "Pravidla, kdo vidí které záznamy, bez zkušebního režimu (tarif Organization)",
+          "funkce": "jen-sve-zaznamy"
+        },
+        {
+          "co": "Filtr data na celý den",
           "funkce": "pohledy"
+        },
+        {
+          "co": "E-mail z automatizace jako odpověď do existujícího vlákna; ve formuláři automatizace výběr více hodnot",
+          "funkce": "automatizace"
+        },
+        {
+          "co": "Přidání pole a úprava částí karty přímo z karty záznamu (za přepínačem)",
+          "funkce": "rozvrzeni-karty"
+        }
+      ],
+      "zpracovano": "2026-11-20"
+    },
+    {
+      "verze": "1.19.0",
+      "datum": "2026-03-23",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.19.0",
+      "zmeny": [
+        {
+          "co": "Role jde vybrat rovnou při pozvání člena týmu",
+          "funkce": "role-opravneni"
+        },
+        {
+          "co": "Část změn od kolegů se ukáže hned, bez obnovení stránky"
+        },
+        {
+          "co": "Filtr podle člena týmu u polí Vytvořil a Upravil, filtr data podle čtvrtletí",
+          "funkce": "pohledy"
+        },
+        {
+          "co": "Opakování kroku pro každou položku seznamu pokračuje, i když jedna položka selže",
+          "funkce": "automatizace"
+        }
+      ],
+      "zpracovano": "2026-11-20"
+    },
+    {
+      "verze": "1.18.0",
+      "datum": "2026-02-19",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.18.0",
+      "zmeny": [
+        {
+          "co": "V poznámce jde znakem @ odkázat na firmu, osobu nebo jiný záznam"
+        },
+        {
+          "co": "Nové pole se samo přidá na kartu záznamu; nový typ záznamu dostane kartu",
+          "funkce": "rozvrzeni-karty"
+        },
+        {
+          "co": "Koncept e-mailu jako krok automatizace (za přepínačem)",
+          "funkce": "koncept-emailu"
+        },
+        {
+          "co": "Úprava postranní nabídky a změny od kolegů hned na obrazovce (za přepínačem a jako zkušební funkce)"
+        }
+      ],
+      "zpracovano": "2026-11-20"
+    },
+    {
+      "verze": "1.17.0",
+      "datum": "2026-02-18",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.17.0",
+      "zmeny": [
+        {
+          "co": "Pole Soubory pro všechny; přílohy se na něj převedly",
+          "funkce": "vlastni-zaznamy"
+        },
+        {
+          "co": "Možnosti výběru jde při zakládání pole vložit celým seznamem najednou",
+          "funkce": "vlastni-zaznamy"
+        },
+        {
+          "co": "E-mail z automatizace více příjemcům",
+          "funkce": "automatizace"
+        },
+        {
+          "co": "Přehlednější AI chat a volba modelu (AI za přepínačem)",
+          "funkce": "ai-chat"
         }
       ],
       "zpracovano": "2026-11-20"
@@ -1029,145 +1379,16 @@
       "zpracovano": "2026-11-20"
     },
     {
-      "verze": "1.17.0",
-      "datum": "2026-02-18",
-      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.17.0",
+      "verze": "1.15.0",
+      "datum": "2026-01-08",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.15.0",
       "zmeny": [
         {
-          "co": "Pole Soubory pro všechny; přílohy se na něj převedly",
-          "funkce": "vlastni-zaznamy"
+          "co": "U záznamu je vidět, kdo ho naposledy upravil"
         },
         {
-          "co": "Možnosti výběru jde při zakládání pole vložit celým seznamem najednou",
-          "funkce": "vlastni-zaznamy"
-        },
-        {
-          "co": "E-mail z automatizace více příjemcům",
-          "funkce": "automatizace"
-        },
-        {
-          "co": "Přehlednější AI chat a volba modelu (AI za přepínačem)",
-          "funkce": "ai-chat"
-        }
-      ],
-      "zpracovano": "2026-11-20"
-    },
-    {
-      "verze": "1.18.0",
-      "datum": "2026-02-19",
-      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.18.0",
-      "zmeny": [
-        {
-          "co": "V poznámce jde znakem @ odkázat na firmu, osobu nebo jiný záznam"
-        },
-        {
-          "co": "Nové pole se samo přidá na kartu záznamu; nový typ záznamu dostane kartu",
-          "funkce": "rozvrzeni-karty"
-        },
-        {
-          "co": "Koncept e-mailu jako krok automatizace (za přepínačem)",
-          "funkce": "koncept-emailu"
-        },
-        {
-          "co": "Úprava postranní nabídky a změny od kolegů hned na obrazovce (za přepínačem a jako zkušební funkce)"
-        }
-      ],
-      "zpracovano": "2026-11-20"
-    },
-    {
-      "verze": "1.19.0",
-      "datum": "2026-03-23",
-      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.19.0",
-      "zmeny": [
-        {
-          "co": "Role jde vybrat rovnou při pozvání člena týmu",
-          "funkce": "role-opravneni"
-        },
-        {
-          "co": "Část změn od kolegů se ukáže hned, bez obnovení stránky"
-        },
-        {
-          "co": "Filtr podle člena týmu u polí Vytvořil a Upravil, filtr data podle čtvrtletí",
+          "co": "U hotové nástěnky jde změnit pole, podle kterého se karty dělí do sloupců",
           "funkce": "pohledy"
-        },
-        {
-          "co": "Opakování kroku pro každou položku seznamu pokračuje, i když jedna položka selže",
-          "funkce": "automatizace"
-        }
-      ],
-      "zpracovano": "2026-11-20"
-    },
-    {
-      "verze": "1.20.0",
-      "datum": "2026-03-31",
-      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.20.0",
-      "zmeny": [
-        {
-          "co": "Vlastní postranní nabídka: položky, složky, odkazy a oblíbené na jednom místě"
-        },
-        {
-          "co": "Pravidla, kdo vidí které záznamy, bez zkušebního režimu (tarif Organization)",
-          "funkce": "jen-sve-zaznamy"
-        },
-        {
-          "co": "Filtr data na celý den",
-          "funkce": "pohledy"
-        },
-        {
-          "co": "E-mail z automatizace jako odpověď do existujícího vlákna; ve formuláři automatizace výběr více hodnot",
-          "funkce": "automatizace"
-        },
-        {
-          "co": "Přidání pole a úprava částí karty přímo z karty záznamu (za přepínačem)",
-          "funkce": "rozvrzeni-karty"
-        }
-      ],
-      "zpracovano": "2026-11-20"
-    },
-    {
-      "verze": "1.21.0",
-      "datum": "2026-04-09",
-      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.21.0",
-      "zmeny": [
-        {
-          "co": "Odpověď na e-mail přímo z detailu konverzace v Twenty",
-          "funkce": "posta-kalendar"
-        },
-        {
-          "co": "AI jako zkušební funkce, kterou si zapne správce",
-          "funkce": "ai-chat"
-        }
-      ],
-      "zpracovano": "2026-11-20"
-    },
-    {
-      "verze": "1.22.4",
-      "datum": "2026-04-17",
-      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.22.4",
-      "zmeny": [
-        {
-          "co": "Tabulka záznamů jako část dashboardu",
-          "funkce": "dashboardy"
-        },
-        {
-          "co": "Dlouhý text jako samostatná část karty (za přepínačem, pro všechny od v2.0)",
-          "funkce": "rozvrzeni-karty"
-        }
-      ],
-      "zpracovano": "2026-11-20"
-    },
-    {
-      "verze": "1.23.0",
-      "datum": "2026-04-20",
-      "url": "https://github.com/twentyhq/twenty/releases/tag/v1.23.0",
-      "zmeny": [
-        {
-          "co": "Hledání v nabídce polí a při přidávání sloupce",
-          "funkce": "pohledy"
-        },
-        {
-          "co": "Návrat rozvržení karty na výchozí a ikony záložek (za přepínačem, pro všechny od v2.0)",
-          "funkce": "rozvrzeni-karty"
         }
       ],
       "zpracovano": "2026-11-20"

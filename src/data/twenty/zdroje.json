@@ -1564,6 +1564,150 @@
       "vydavatel": "Twenty",
       "zkontrolovano": "2026-11-18",
       "stav": "ok"
+    },
+    {
+      "id": "github-twenty-v2-61-0",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.61.0",
+      "nazev": "Twenty v2.61 — filtr v tabulce navázaných záznamů na kartě, aplikace Google Meet, týmová schránka mezi zkušebními funkcemi",
+      "typ": "vydani",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "github-twenty-v2-62-0",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.62.0",
+      "nazev": "Twenty v2.62 — oprava menu pro role bez oprávnění k aplikacím, zrušený stav běhu „Nezahájeno“",
+      "typ": "vydani",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "github-twenty-v2-63-0",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.63.0",
+      "nazev": "Twenty v2.63 — sloupce se souhrnem navázaných záznamů, aplikace WhatsApp, volba nahrávaných schůzek",
+      "typ": "vydani",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "github-twenty-v2-64-1",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.64.1",
+      "nazev": "Twenty v2.64.1 — Odpovědět všem, opakované události, test agenta, počítaná pole za přepínačem",
+      "typ": "vydani",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "github-twenty-v2-65-0",
+      "url": "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.65.0",
+      "nazev": "Twenty v2.65 — interní schůzky se neimportují, shrnutí schůzky do týmové schránky",
+      "typ": "vydani",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "gh-lab",
+      "url": "https://github.com/twentyhq/twenty/blob/main/packages/twenty-server/src/engine/core-modules/feature-flag/constants/public-feature-flag.const.ts",
+      "nazev": "Twenty — zkušební funkce, které si správce zapne sám (Nastavení → Komunita → Funkce)",
+      "typ": "kod",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "gh-pr-31579",
+      "url": "https://github.com/twentyhq/twenty/pull/31579",
+      "nazev": "Twenty — interní schůzky se neimportují, přepínač zrušen (v2.65)",
+      "typ": "kod",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "gh-pr-31315",
+      "url": "https://github.com/twentyhq/twenty/pull/31315",
+      "nazev": "Twenty — záznam schůzek: každý člen si vybere, které schůzky se nahrávají (v2.63)",
+      "typ": "kod",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "gh-pr-30435",
+      "url": "https://github.com/twentyhq/twenty/pull/30435",
+      "nazev": "Twenty — filtr a řazení v tabulce navázaných záznamů na kartě (v2.61)",
+      "typ": "kod",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "gh-pr-31407",
+      "url": "https://github.com/twentyhq/twenty/pull/31407",
+      "nazev": "Twenty — Odpovědět všem u e-mailového vlákna (v2.64.1)",
+      "typ": "kod",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "gh-pr-31100",
+      "url": "https://github.com/twentyhq/twenty/pull/31100",
+      "nazev": "Twenty — sloupce se souhrnem navázaných záznamů (v2.63, zkušební funkce)",
+      "typ": "kod",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "gh-pr-31385",
+      "url": "https://github.com/twentyhq/twenty/pull/31385",
+      "nazev": "Twenty — chat v Microsoft Teams bez přepínače v kódu, zapíná ho správce (v2.64.1)",
+      "typ": "kod",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "gh-pr-31499",
+      "url": "https://github.com/twentyhq/twenty/pull/31499",
+      "nazev": "Twenty — pravidla přístupu přes navázané záznamy bez přepínače (v2.64.1)",
+      "typ": "kod",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "gh-app-linkedin",
+      "url": "https://github.com/twentyhq/twenty/blob/main/packages/twenty-apps/public/linkedin/README.md",
+      "nazev": "Twenty — aplikace LinkedIn: co umí, cena a připojení",
+      "typ": "kod",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "gh-app-whatsapp",
+      "url": "https://github.com/twentyhq/twenty/blob/main/packages/twenty-apps/public/whatsapp/README.md",
+      "nazev": "Twenty — aplikace WhatsApp: co umí, cena a připojení",
+      "typ": "kod",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
+    },
+    {
+      "id": "gh-app-meet",
+      "url": "https://github.com/twentyhq/twenty/blob/main/packages/twenty-apps/public/meet/README.md",
+      "nazev": "Twenty — aplikace Meet (Google Meet): přepisy, poznámky Gemini a tarify Google",
+      "typ": "kod",
+      "vydavatel": "Twenty",
+      "zkontrolovano": "2026-11-30",
+      "stav": "ok"
     }
   ]
 }

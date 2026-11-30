@@ -23,7 +23,7 @@ která založí úkol a uloží koncept e-mailu do schránky obchodníka. Stejn�
 i z Claude nebo ChatGPT přes MCP.
 
 **Co se připravuje:** schválení člověkem přímo uvnitř běhu agenta — agent se zeptá, počká
-na odpověď a teprve pak pokračuje. Výrobce ho ohlásil, zatím je ale za přepínačem. Do té doby
+na odpověď a teprve pak pokračuje. Výrobce ho ohlásil, zatím je ale ve zkušebním provozu. Do té doby
 kontrolu zajišťují koncepty: e-mail napsaný AI vidí obchodník dřív než klient.
 
 Všechno stojí na tom, že komunikace s klientem je v CRM. Jak se tam dostane bez přepisování,

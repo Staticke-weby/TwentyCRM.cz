@@ -46,7 +46,7 @@ Automatizace umí e-mail i rovnou odeslat. U zpráv klientům, které píše AI,
 nechat poslední slovo člověku — koncept je přesně ten krok.
 
 **Co se připravuje:** Twenty chystá, aby se agent mohl uprostřed práce zeptat člověka přímo
-v Twenty a pokračovat až po jeho schválení. Dnes je ve vývoji za přepínačem; do té doby roli
+v Twenty a pokračovat až po jeho schválení. Dnes je ve zkušebním provozu; do té doby roli
 schválení plní koncept e-mailu a úkol, které obchodník zkontroluje.
 
 Popis kroků automatizací najdete v [dokumentaci výrobce](https://docs.twenty.com/cs/user-guide/workflows/capabilities/workflow-actions).

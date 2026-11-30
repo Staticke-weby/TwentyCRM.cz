@@ -11,7 +11,7 @@
       "potreba": "Agent se zadáním a spouštěčem na novou poptávku nebo zakázku. Čtení přílohy spotřebuje AI jako každý jiný úkol.",
       "funkce": ["agent-cte-prilohy", "ai-agenti"],
       "clanek": "/twenty/ai-agenti/ulohy-pro-ai-agenta/",
-      "overeno": "2026-11-18"
+      "overeno": "2026-11-30"
     },
     {
       "id": "agent-jen-pri-zmene",
@@ -23,7 +23,7 @@
       "potreba": "Podmínka se zapisuje krátkým výrazem nad poli záznamu a umí porovnat novou hodnotu s předchozí. Méně zbytečných běhů znamená i menší útratu za AI.",
       "funkce": ["podminene-spousteni-agenta", "ai-agenti"],
       "clanek": "/twenty/ai-agenti/agenti-v-twenty/",
-      "overeno": "2026-11-18"
+      "overeno": "2026-11-30"
     },
     {
       "id": "ico-v-seznamu",
@@ -32,10 +32,10 @@
       "produkt": ["sales"],
       "oblast": "na-miru",
       "reseni": "Od verze 2.59 může sloupec v pohledu ukázat údaj z navázaného záznamu — u obchodního případu třeba IČO nebo segment jeho klienta. Údaj se nikam nekopíruje, takže když se u klienta změní, seznam hned ukáže novou hodnotu.",
-      "potreba": "Takový sloupec se nastavuje v definici aplikace nad Twenty, ne kliknutím v pohledu. Je to drobná úprava pro správce systému.",
+      "potreba": "Takový sloupec se dnes nastavuje v definici aplikace nad Twenty — drobná úprava pro správce systému. Kliknutím v tabulce ho od verze 2.63 přidáte jen jako zkušební funkci.",
       "funkce": ["sloupec-z-navazaneho-zaznamu", "pohledy"],
       "clanek": "/twenty/na-miru/pohledy-pro-kazdou-roli/",
-      "overeno": "2026-11-18"
+      "overeno": "2026-11-30"
     },
     {
       "id": "claude-k-crm",
@@ -47,7 +47,7 @@
       "potreba": "Tarif Claude nebo ChatGPT, který vlastní připojení dovolí — podle tarifu se liší, kdo ho přidá a jestli asistent smí i zapisovat.",
       "funkce": ["mcp-server", "mcp-spousti-automatizaci"],
       "clanek": "/twenty/mcp/pripojeni-claude-a-chatgpt/",
-      "overeno": "2026-11-18"
+      "overeno": "2026-11-30"
     },
     {
       "id": "komu-se-ozvat",
@@ -59,7 +59,7 @@
       "potreba": "Synchronizovaná pošta a kalendář, aby CRM vědělo o posledním kontaktu, a automatizace s počtem dní, který si určíte.",
       "funkce": ["automatizace", "posta-kalendar", "ai-krok-automatizace"],
       "clanek": "/twenty/po-jednani/kdo-se-odmlcel/",
-      "overeno": "2026-11-18"
+      "overeno": "2026-11-30"
     },
     {
       "id": "ukol-po-schuzce",
@@ -71,7 +71,7 @@
       "potreba": "Přepis nebo zápis schůzky v CRM — z nahrávání v Twenty nebo ze zápisníku jako Fireflies — a automatizace s AI krokem.",
       "funkce": ["ai-krok-automatizace", "koncept-emailu", "zapisniky-schuzek"],
       "clanek": "/twenty/po-jednani/ukol-a-e-mail-po-schuzce/",
-      "overeno": "2026-11-18"
+      "overeno": "2026-11-30"
     },
     {
       "id": "nova-poptavka-bez-majitele",
@@ -83,7 +83,7 @@
       "potreba": "Automatizace na nového zájemce a seznam obchodníků, mezi které se poptávky dělí.",
       "funkce": ["pridelovani-dokola", "automatizace"],
       "clanek": "/twenty/obchod/rozdelovani-poptavek/",
-      "overeno": "2026-11-18"
+      "overeno": "2026-11-30"
     },
     {
       "id": "vykaz-na-miste",
@@ -96,7 +96,31 @@
       "funkce": ["vlastni-zaznamy", "pohledy"],
       "hotove": "servis",
       "clanek": "/twenty/servis/servisni-vykaz/",
-      "overeno": "2026-11-18"
+      "overeno": "2026-11-30"
+    },
+    {
+      "id": "nahravat-jen-jednani-s-klienty",
+      "situace": "Jednání s klientem chci mít v CRM, ale interní porady nahrávat nechci",
+      "role": ["obchodnik", "vedouci"],
+      "produkt": ["sales", "servis"],
+      "oblast": "e-maily-a-schuzky",
+      "reseni": "Od verze 2.63 si v Twenty každý člen týmu vybere, které své schůzky nechá nahrávacím asistentem zaznamenat: všechny, jen interní, jen s lidmi mimo firmu, nebo žádné. Obchodník tak má přepis a shrnutí jednání u klienta v CRM, porada týmu se nenahrává. U jednotlivé schůzky jde volbu přepnout ručně.",
+      "potreba": "Připojený kalendář a nahrávací asistent Twenty. Kdy nahrávat a jak o tom informovat účastníky, rozhoduje vaše firma.",
+      "funkce": ["nahravani-schuzek", "posta-kalendar"],
+      "clanek": "/twenty/e-maily-a-schuzky/zaznam-a-prepis-schuzek/",
+      "overeno": "2026-11-30"
+    },
+    {
+      "id": "jen-otevrene-na-karte",
+      "situace": "Na kartě klienta se rozjednaný obchod ztrácí mezi desítkami uzavřených",
+      "role": ["obchodnik", "vedouci"],
+      "produkt": ["sales", "servis"],
+      "oblast": "na-miru",
+      "reseni": "Od verze 2.61 jde tabulce souvisejících záznamů na kartě nastavit filtr a řazení. Karta klienta tak ukáže jen otevřené obchodní případy, největší nahoře; v servisu karta zařízení jen nevyřízené zakázky. Uzavřené záznamy nezmizí, jen nepřekáží.",
+      "potreba": "Úprava rozvržení karty, kterou správce udělá jednou pro celý typ záznamu.",
+      "funkce": ["rozvrzeni-karty", "pohledy"],
+      "clanek": "/twenty/na-miru/pohledy-pro-kazdou-roli/",
+      "overeno": "2026-11-30"
     }
   ]
 }

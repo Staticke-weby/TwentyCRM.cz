@@ -1,19 +1,20 @@
 ---
 title: "Ada: AI kolegyně v týmové schránce Twenty — co se připravuje"
-description: "Twenty připravuje týmovou schránku, kde kolegové spolu s AI asistentkou Adou řeší konverzace a předávají jí úkoly jako člověku. Co ohlásila vydání 2.46–2.57.1, co to firmě umožní, až to bude, a co jde už dnes. Zatím za přepínačem."
+description: "Twenty připravuje týmovou schránku, kde kolegové spolu s AI asistentkou Adou řeší konverzace a předávají jí úkoly jako člověku. Co ohlásila vydání 2.46–2.65, co to firmě umožní, až to bude, a co jde už dnes. Od verze 2.61 zkušební funkce, kterou si zapne správce."
 vMenu: Ada v týmové schránce
 poradi: 5
-overeno: 2026-11-13
-verzeTwenty: '2.58'
+overeno: 2026-11-30
+verzeTwenty: '2.65'
 temata: [ai, agenti, komunikace]
 funkce: [ada-tymova-schranka, schvaleni-clovekem, ai-chat, ai-agenti, koncept-emailu, slack, role-opravneni]
-zdroje: [gh-vydani, gh-prepinace, github-twenty-v2-46-0, github-tag-twenty-2fv2-49-0, github-twenty-v2-56-0, github-tag-twenty-2fv2-57-0, github-tag-twenty-2fv2-57-1]
+zdroje: [gh-vydani, gh-prepinace, github-twenty-v2-46-0, github-tag-twenty-2fv2-49-0, github-twenty-v2-56-0, github-tag-twenty-2fv2-57-0, github-tag-twenty-2fv2-57-1, github-twenty-v2-61-0, github-twenty-v2-63-0, github-twenty-v2-65-0, gh-lab]
 ---
 
 **Ada je AI asistentka, kterou Twenty připravuje pro týmovou schránku: kolegové ji v konverzaci
 označí jako člověka a ona úkol převezme, odpoví nebo se zeptá, když něco potřebuje. Ve vydáních
-2.46 až 2.57.1 (říjen–listopad 2026) výrobce postupně přidal její základy, celá schránka je ale
-v kódu stále za přepínačem — běžně dostupná zatím není.**
+2.46 až 2.65 (říjen–listopad 2026) výrobce postupně přidal její základy. Od verze 2.61 je týmová
+schránka mezi zkušebními funkcemi, které si správce zapne sám — hotová a běžně dostupná ale
+zatím není.**
 
 Píšeme o ní proto, že ukazuje, kam se Twenty posouvá: od AI, které se ptáte v okně chatu, k AI,
 která sedí v týmové konverzaci vedle lidí. Tady je, co bylo ohlášeno, co by to firmě umožnilo
@@ -30,11 +31,15 @@ Podle poznámek k vydáním na GitHubu:
 | **2.56** (5. 11. 2026) | pravidla, kdy Ada do konverzace vstupuje a kdy odpovídá; správce nastaví jméno a obrázek asistenta |
 | **2.57** (9. 11. 2026) | soukromé zprávy mezi členy týmu přímo ze schránky |
 | **2.57.1** (9. 11. 2026) | nastavené jméno a obrázek asistenta se zobrazují v hlavičkách zpráv a zmínkách |
+| **2.59** (16. 11. 2026) | citace, úprava a mazání vlastních zpráv, potvrzení o přečtení, kdo je online, obrázky v chatu; schválení více navržených záznamů najednou |
+| **2.61** (22. 11. 2026) | týmová schránka mezi zkušebními funkcemi, které si správce zapne v nastavení; upozornění na nové zprávy v prohlížeči |
+| **2.62–2.63** (23.–24. 11. 2026) | reakce emoji v přímých zprávách; tlačítko Účastníci s tím, komu je konverzace přidělená a kdo v ní je |
+| **2.65** (27. 11. 2026) | přílohy v přímých zprávách; po nahrané schůzce přijde do schránky shrnutí s dohodnutými úkoly a nabídka připravit navazující úkoly nebo e-mail |
 
-V seznamu přepínačů v kódu Twenty jsou k 12. 11. 2026 pořád přepínač týmové schránky s AI
-a přepínač pro identitu v přímých zprávách. Výrobce je zapíná jednotlivým prostorům; dokud z kódu
-nezmizí, nejde o funkci, se kterou by se dalo počítat. Jakmile se to změní, štítek stavu pod
-článkem se aktualizuje sám.
+Od verze 2.61 je týmová schránka v seznamu zkušebních funkcí, které si správce zapne sám
+v nastavení. Zkušební provoz znamená, že výrobce ji ještě nevydal jako hotovou a může ji měnit;
+pro ostrý provoz s ní proto zatím nepočítáme. Jakmile ji výrobce vydá, štítek stavu pod článkem
+se aktualizuje sám.
 
 ## Co vám to umožní, až to bude
 
@@ -95,13 +100,14 @@ Co se v Twenty dál připravuje, sleduje stránka [Kam Twenty míří](/twenty/k
 
 ### Můžu Adu používat už dnes?
 
-Běžně ne. Týmová schránka, ve které Ada pracuje, je k 12. 11. 2026 v kódu Twenty za přepínačem.
-Podobné úlohy dnes zvládne AI chat, agenti se spouštěči a koncepty e-mailů.
+Na zkoušku ano. Od verze 2.61 si týmovou schránku, ve které Ada pracuje, zapne správce mezi
+zkušebními funkcemi; výrobce ji ale zatím nevydal jako hotovou. Podobné úlohy dnes spolehlivě
+zvládne AI chat, agenti se spouštěči a koncepty e-mailů.
 
 ### Kdy bude Ada dostupná?
 
 Výrobce termín neuvádí a Twenty nemá veřejný plán vývoje. Stav sledujeme u každého vydání; jakmile
-přepínač z kódu zmizí, aktualizujeme štítek i tento článek.
+ji výrobce vydá jako hotovou, aktualizujeme štítek i tento článek.
 
 ### Bude Ada vidět všechna data v CRM?
 

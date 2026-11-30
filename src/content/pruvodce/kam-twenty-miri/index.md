@@ -3,10 +3,10 @@ title: "Kam Twenty míří"
 description: "Pět směrů, kterými se open-source Twenty vyvíjí: agentní pracovní prostor, aplikace, MCP oběma směry, konverzace v CRM a připravenost pro větší firmy. U každého co lze nastavit dnes, co se připravuje a důkaz."
 vMenu: "Kam Twenty míří"
 poradi: 11
-overeno: 2026-11-18
-verzeTwenty: '2.59'
+overeno: 2026-11-30
+verzeTwenty: '2.65'
 temata: [ai, mcp, agenti, aplikace, komunikace, opravneni]
-zdroje: [gh-vydani, twenty-vydani, gh-prepinace, gh-pr-29762, gh-pr-29957, gh-pr-30083, gh-pr-30128, gh-pr-30252, github-twenty-v2-58-0, github-twenty-v2-59-0, github-pull-28732, github-pull-30156, github-pull-30232, github-pull-29822]
+zdroje: [gh-vydani, twenty-vydani, gh-prepinace, gh-pr-29762, gh-pr-29957, gh-pr-30083, gh-pr-30128, gh-pr-30252, github-twenty-v2-58-0, github-twenty-v2-59-0, github-pull-28732, github-pull-30156, github-pull-30232, github-pull-29822, github-twenty-v2-61-0, github-twenty-v2-63-0, github-twenty-v2-64-1, github-twenty-v2-65-0, gh-lab, gh-pr-31385, gh-pr-31499]
 ---
 
 **Twenty se mění z CRM, do kterého se kliká, v pracovní prostředí, kde vedle lidí pracují AI agenti
@@ -39,14 +39,16 @@ jim zadává a schvaluje práci.
   (v2.40); AI krok v automatizacích s vlastním omezeným oprávněním (v2.56); AI třídění poptávek
   a e-mailů (v2.42); AI postaví dashboard nebo pohled (v2.20); e-mail napsaný AI jako koncept, který
   odešle člověk; agent si sám přečte PDF nebo obrázek přiložený k záznamu (v2.59) a spustí se jen
-  za splněné podmínky, třeba při změně fáze (v2.59).
+  za splněné podmínky, třeba při změně fáze (v2.59); agenta jde vyzkoušet tlačítkem Test přímo z jeho
+  stránky (v2.64.1).
 - **Připravuje se:** AI asistentka Ada v týmové schránce, které kolega předá úkol v konverzaci
-  jako člověku, a přímé zprávy mezi kolegy (v2.46–v2.57.1, za přepínačem); agent, který se uprostřed
-  práce zeptá člověka a počká na schválení (v2.46, za přepínačem).
+  jako člověku, a přímé zprávy mezi kolegy (v2.46–v2.65); agent, který se uprostřed práce zeptá
+  člověka a počká na schválení (v2.46). Od v2.61 si obojí správce zapne jako zkušební funkci.
 - **Důkaz:** [v2.46](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.46.0),
   [v2.56](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.56.0),
   [v2.57](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.57.0),
-  [v2.59](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.59.0) a
+  [v2.59](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.59.0),
+  [v2.61](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.61.0) a
   [seznam přepínačů v kódu](https://github.com/twentyhq/twenty/blob/main/packages/twenty-shared/src/types/FeatureFlagKey.ts).
 
 Víc v článcích [Agenti v Twenty](/twenty/ai-agenti/agenti-v-twenty/) a
@@ -61,11 +63,16 @@ obrazovky, automatizace i agenti v jednom balíčku.
   (v2.46); automatizace, agenti a dovednosti se dají z jedné instalace vytáhnout a přenést do jiné
   (v2.53.1); vlastní typy záznamů, pole a vazby mnoho na mnoho (v2.45).
 - **Připravuje se:** obchod s aplikacemi (zkušební provoz od v2.43, výpis aplikací v2.54); AI, která
-  podle popisu postaví a zveřejní vlastní panel na kartě záznamu (v2.55, za přepínačem).
+  podle popisu postaví a zveřejní vlastní panel na kartě záznamu (v2.55, za přepínačem); počítaná
+  pole, která si hodnotu spočítají z jiných polí a navázaných záznamů (v2.63–v2.65, za přepínačem);
+  sloupce se souhrnem navázaných záznamů, třeba počtem otevřených obchodů klienta (v2.63, zkušební
+  funkce, kterou si zapne správce).
 - **Směr vývoje:** obrazovky postavené AI se dají umístit do rozvržení stránek
   ([#28732](https://github.com/twentyhq/twenty/pull/28732), rozpracováno).
 - **Důkaz:** [v2.54](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.54.0),
-  [v2.55](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.55.0).
+  [v2.55](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.55.0),
+  [v2.63](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.63.0),
+  [v2.65](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.65.0).
 
 Co aplikace jsou a kdy dávají smysl, vysvětluje článek
 [Aplikace nad Twenty](/twenty/na-miru/aplikace-nad-twenty/).
@@ -80,13 +87,14 @@ s CRM a připravuje se, aby AI v Twenty sáhla do dalších systémů.
   obrazovka nastavení v2.19); Twenty asistentovi označí, které akce data jen čtou a které je mění
   (v2.6); přihlášený uživatel nechá asistenta spustit připravenou automatizaci (v2.57); Claude
   a ChatGPT jsou v nastavení mezi dostupnými aplikacemi s tlačítkem pro připojení (v2.59).
-- **Připravuje se:** AI chat v Twenty použije nástroje jiných systémů přes MCP (zkušební provoz,
-  v2.57 za přepínačem); aplikace mohou nabízet vlastní MCP servery (v2.54); krok automatizace, který
-  zavolá nástroj jiného systému (v2.58, za přepínačem).
+- **Připravuje se:** AI chat v Twenty použije nástroje jiných systémů přes MCP (v2.57) a krok
+  automatizace zavolá nástroj jiného systému (v2.58) — od v2.64.1 zkušební funkce, kterou si zapne
+  správce; aplikace mohou nabízet vlastní MCP servery (v2.54).
 - **Směr vývoje:** ChatGPT a Claude jako
   vestavěné aplikace, ke kterým si každý uživatel připojí svůj účet
   ([#29762](https://github.com/twentyhq/twenty/pull/29762), rozpracováno).
 - **Důkaz:** [v2.57](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.57.0),
+  [v2.64.1](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.64.1),
   [změna #29822](https://github.com/twentyhq/twenty/pull/29822).
 
 Víc v článcích [Jak připojit Claude a ChatGPT](/twenty/mcp/pripojeni-claude-a-chatgpt/) a
@@ -99,15 +107,20 @@ zpráva.
 
 - **Lze nastavit dnes:** e-maily a kalendář na kartě klienta (Gmail, Microsoft 365, ostatní přes IMAP);
   ruční přiřazení e-mailů a schůzek firmy k obchodu (v2.51); sdílená schránka přeposíláním (v2.4);
-  nahrávání a přepis schůzek (v2.17); zápisy z Fireflies, Fathom, Granola a přepisy z Teams se shrnutím
-  od AI (v2.7–v2.51); konverzace z LinkedInu včetně odpovědí z CRM přes aplikaci třetí strany
-  (v2.55–v2.56); asistent Twenty ve Slacku (v2.26).
-- **Připravuje se:** asistent Twenty v Microsoft Teams (rozpracovaný od v2.46); e-mailové kampaně
-  (dokumentace je vede jako zkušební provoz).
-- **Směr vývoje:** ruční propojení uživatelů Teams s členy týmu v Twenty
-  ([#30156](https://github.com/twentyhq/twenty/pull/30156), rozpracováno).
+  nahrávání a přepis schůzek, u kterého si každý vybere, které schůzky se nahrávají (v2.17, volba
+  v2.63); zápisy z Fireflies, Fathom, Granola a přepisy z Teams a Google Meet se shrnutím od AI
+  (v2.7–v2.61); interní schůzky se do CRM neukládají (v2.65); Odpovědět všem a opakované schůzky
+  založené z CRM (v2.64.1); asistent Twenty ve Slacku (v2.26).
+- **Připravuje se:** konverzace z LinkedInu (v2.54–v2.65) a WhatsAppu (v2.63) včetně odpovědí
+  z CRM — placené aplikace výrobce přes službu třetí strany, ve zkušebním obchodě s aplikacemi;
+  asistent Twenty v Microsoft Teams (rozpracovaný od v2.46, od v2.64.1 ho v kódu zapíná správce,
+  výrobce ho ale v popisu aplikace zatím neuvádí); shrnutí nahrané schůzky s dohodnutými úkoly
+  do týmové schránky (v2.65, zkušební funkce); e-mailové kampaně (dokumentace je vede jako
+  zkušební provoz).
 - **Důkaz:** [v2.51](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.51.0),
   [v2.56](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.56.0),
+  [v2.63](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.63.0),
+  [v2.65](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.65.0),
   [přehled novinek na twenty.com](https://twenty.com/releases).
 
 Víc v oblasti [CRM, které se vyplní samo](/twenty/e-maily-a-schuzky/).
@@ -119,11 +132,14 @@ smějí do AI a kdo co změnil.
 
 - **Lze nastavit dnes:** role a oprávnění na typy záznamů a pole i pro AI agenty; pravidla pro kontrolu dat, která nepustí neúplný záznam lidem ani AI (v2.56, tarif Organization); záložní kódy
   dvoufázového přihlášení (v2.46). Jednotné přihlášení a záznam změn jsou v tarifu Organization.
+  Záznam, který člen nesmí číst, se mu neotevře ani jako prázdný formulář a části karty, které
+  nesmí vidět, se mu skryjí (v2.63–v2.65).
 - **Připravuje se:** sdílení jednotlivého záznamu (v2.45) a soukromé záznamy, které vidí jen autor a ti, s kým je sdílí (v2.55–v2.57, za
   přepínačem); pravidla pro data v AI — zpracování jen v EU a bez uchovávání u poskytovatele
   (v2.57, za přepínačem; popisuje je právní FAQ výrobce).
-- **Směr vývoje:** přístupové skupiny a jemnější pravidla, kdo vidí které záznamy (přepínače v kódu,
-  [#30252](https://github.com/twentyhq/twenty/pull/30252) rozpracováno).
+- **Směr vývoje:** přístupové skupiny a jemnější pravidla, kdo vidí které záznamy, třeba přes
+  navázaný záznam ([#30252](https://github.com/twentyhq/twenty/pull/30252); ve v2.64.1 výrobce
+  zrušil přepínače v kódu — [#31499](https://github.com/twentyhq/twenty/pull/31499)).
 - **Důkaz:** [v2.55](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.55.0),
   [v2.57](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.57.0).
 

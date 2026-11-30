@@ -3,17 +3,17 @@ title: Twenty použije další firemní systémy přes MCP — co se připravuje
 description: Dnes se přes MCP připojují k Twenty AI asistenti zvenčí. Připravuje se opačný směr — AI v Twenty si sama sáhne do dalších systémů, aniž by se data kopírovala. Kde je vývoj v listopadu 2026, co to firmě umožní a jak propojit systémy už dnes.
 vMenu: Twenty volá další systémy
 poradi: 6
-overeno: 2026-11-18
-verzeTwenty: '2.59'
+overeno: 2026-11-30
+verzeTwenty: '2.65'
 temata: [mcp, ai, automatizace]
 funkce: [mcp-klient, mcp-krok-automatizace, mcp-server, automatizace, aplikace]
-zdroje: [gh-vydani, gh-prepinace, gh-pr-29957, docs-dovednosti, docs-akce, docs-spoustece, docs-mcp, github-twenty-v2-53-1, github-twenty-v2-54-0, github-twenty-v2-57-0]
+zdroje: [gh-vydani, gh-prepinace, gh-pr-29957, docs-dovednosti, docs-akce, docs-spoustece, docs-mcp, github-twenty-v2-53-1, github-twenty-v2-54-0, github-twenty-v2-57-0, github-twenty-v2-61-0, github-twenty-v2-64-1, gh-lab]
 ---
 
 **Připravuje se: AI uvnitř Twenty si bude moci přes MCP sáhnout do dalších firemních systémů —
 přečíst z nich údaje nebo v nich něco udělat — aniž by se data musela do CRM kopírovat.** Výrobce
-tuhle část v listopadu 2026 vede jako zkušební provoz, který ještě není spuštěný; v kódu je za
-přepínačem. Už dnes lze nastavit opačný směr: k Twenty se přes MCP připojují Claude, ChatGPT a další
+tuhle část v listopadu 2026 vede jako zkušební provoz: od verze 2.64.1 si ji správce může zapnout
+mezi zkušebními funkcemi v nastavení, hotová ale zatím není. Už dnes lze nastavit opačný směr: k Twenty se přes MCP připojují Claude, ChatGPT a další
 asistenti.
 
 MCP je otevřený standard, přes který AI nástroje pracují s firemními systémy (vysvětluje ho
@@ -29,7 +29,8 @@ Až bude funkce dostupná, změní hlavně tři věci:
 - **Bez synchronizace.** Data zůstanou tam, kde vznikají. Nic se nepřenáší v noci tabulkami,
   nic nezastará a neexistují dvě verze téže informace.
 - **Krok v jiném systému přímo z automatizace.** Twenty přidalo krok automatizace „MCP nástroj",
-  který zavolá nástroj jiného systému. Vyšel ve verzi 2.58, zatím je ale ve vývoji vypnutý (za přepínačem).
+  který zavolá nástroj jiného systému. Vyšel ve verzi 2.58 a zapíná se spolu s ostatními MCP
+  servery jako zkušební funkce.
 
 Pro firmu je to další kus myšlenky „jedna paměť firmy": CRM nemusí obsahovat všechno, aby AI
 v CRM věděla všechno, co potřebuje.
@@ -45,6 +46,8 @@ Twenty k tomu skládá díly vydání po vydání:
 | 2.57 (9. 11. 2026) | Nástroje externích MCP serverů se zpřístupní AI chatu — za přepínačem |
 | 2.58 (13. 11. 2026) | Krok „MCP nástroj" v automatizacích — za přepínačem |
 | 2.59 (16. 11. 2026) | Krok „MCP nástroj" jde před spuštěním vyzkoušet — stále za přepínačem |
+| 2.61 (22. 11. 2026) | MCP servery se přidávají v nastavení AI a člen týmu se k serveru přihlásí ze stránky jeho nastavení |
+| 2.64.1 (27. 11. 2026) | MCP servery mezi zkušebními funkcemi, které si správce zapne sám |
 
 Dokumentace pro vývojáře aplikací to říká přímo: MCP servery jsou ve zkušebním provozu a ještě
 nejsou spuštěné — aplikace je mohou deklarovat, ale pracovní prostory jejich nástroje zatím
@@ -100,8 +103,9 @@ Kam Twenty míří dál, shrnuje stránka [Kam Twenty míří](/twenty/kam-twent
 
 ### Můžeme to používat už dnes?
 
-Běžně ne. Funkce je ve zkušebním provozu za přepínačem a výrobce ji ještě nespustil. Odpovědi
-z více systémů dnes nabídne Claude nebo ChatGPT připojený k Twenty i k dalším systémům.
+Na zkoušku ano: od verze 2.64.1 si ji správce zapne mezi zkušebními funkcemi. Výrobce ji ale
+ještě nevydal jako hotovou, proto ji pro ostrý provoz zatím nedoporučujeme. Odpovědi z více systémů
+dnes spolehlivě nabídne Claude nebo ChatGPT připojený k Twenty i k dalším systémům.
 
 ### Kdy to bude hotové?
 

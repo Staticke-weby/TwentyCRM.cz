@@ -23,7 +23,7 @@ a třídění poptávek a e-mailů do kategorií. Každý agent pracuje pod rol�
 a měnit — stejně jako u kolegy.
 
 **Co se připravuje:** AI asistentka Ada v týmové schránce, které se předá úkol v konverzaci,
-a schválení člověkem přímo uvnitř běhu agenta. Obojí výrobce ohlásil, zatím je to ale za přepínačem.
+a schválení člověkem přímo uvnitř běhu agenta. Obojí výrobce ohlásil, zatím je to ale ve zkušebním provozu.
 Do té doby kontrolu zajišťují koncepty: zprávu napsanou AI vidí člověk dřív než klient.
 
 Směr je zřejmý: AI v CRM se posouvá od chatu, kterého se ptáte, k agentům, kteří pracují vedle týmu.

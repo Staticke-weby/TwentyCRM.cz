@@ -71,8 +71,8 @@ kontrole, místo aby ji odeslal.
 Návod výrobce je v dokumentaci ke [krokům automatizací](https://docs.twenty.com/cs/user-guide/workflows/capabilities/workflow-actions)
 a k [oprávněním AI agentů](https://docs.twenty.com/cs/user-guide/ai/capabilities/permissions-access-control).
 
-**Co se připravuje.** Ve vydáních 2.46–2.57 výrobce ohlásil i věci, které jsou zatím za přepínačem,
-tedy ne běžně dostupné: **Ada**, AI kolegyně v týmové schránce, které kolega v konverzaci předá úkol
+**Co se připravuje.** Ve vydáních 2.46–2.57 výrobce ohlásil i věci, které zatím nejsou běžně
+dostupné — od verze 2.61 si je správce může zapnout jen jako zkušební funkci: **Ada**, AI kolegyně v týmové schránce, které kolega v konverzaci předá úkol
 jako člověku, a **schválení člověkem uvnitř běhu agenta** — agent se zeptá, počká na odpověď a teprve
 pak pokračuje. Aktuální stav obou funkcí ukazuje přehled níže.
 
@@ -127,7 +127,7 @@ se v Twenty připravuje.
 ### Co je Ada?
 
 AI asistentka, kterou Twenty ohlásil pro týmovou schránku: kolega ji v konverzaci označí jako
-člověka a ona úkol převezme. Zatím je za přepínačem, tedy ne běžně dostupná — připravuje se.
+člověka a ona úkol převezme. Zatím je ve zkušebním provozu, tedy ne běžně dostupná — připravuje se.
 
 ### Uvidí agent data, která vidět nemá?
 

@@ -91,7 +91,7 @@
         "twenty-vydani",
         "gh-vydani"
       ],
-      "overeno": "2026-11-18",
+      "overeno": "2026-11-30",
       "temata": [
         "ai",
         "agenti"
@@ -276,14 +276,16 @@
       "nazev": "Ada — AI kolegyně v týmové schránce",
       "prinos": "AI asistentka, kterou kolegové označí v konverzaci jako člověka a ona úkol převezme.",
       "stav": "pripravuje-se",
-      "duvod": "prepinac",
+      "duvod": "beta",
       "od": null,
       "omezeni": [],
       "zdroje": [
         "gh-vydani",
-        "gh-prepinace"
+        "gh-prepinace",
+        "github-twenty-v2-61-0",
+        "gh-lab"
       ],
-      "overeno": "2026-11-18",
+      "overeno": "2026-11-30",
       "temata": [
         "ai",
         "agenti"
@@ -292,21 +294,24 @@
         "Ada",
         "inbox",
         "direct message"
-      ]
+      ],
+      "pozn": "Interní: od v2.61 je přepínač IS_AI_CHAT_INBOX_ENABLED mezi veřejnými (Lab) — správce si týmovou schránku zapne v Nastavení → Komunita → Funkce. Dotazy agenta a automatizací na člena chodí do schránky (popis přepínače v SettingsAdminFeatureFlagMetadata.ts, v2.65)."
     },
     {
       "id": "schvaleni-clovekem",
       "nazev": "Agent se zeptá a počká na schválení",
       "prinos": "Agent připraví krok, pošle ho člověku ke schválení a pokračuje až po odpovědi.",
       "stav": "pripravuje-se",
-      "duvod": "prepinac",
+      "duvod": "beta",
       "od": null,
       "omezeni": [],
       "zdroje": [
         "gh-vydani",
-        "gh-prepinace"
+        "gh-prepinace",
+        "github-twenty-v2-61-0",
+        "gh-lab"
       ],
-      "overeno": "2026-11-18",
+      "overeno": "2026-11-30",
       "temata": [
         "ai",
         "agenti"
@@ -315,7 +320,8 @@
         "approval",
         "human input",
         "inbox"
-      ]
+      ],
+      "pozn": "Interní: od v2.61 je přepínač IS_AI_CHAT_INBOX_ENABLED mezi veřejnými (Lab) — správce si týmovou schránku zapne v Nastavení → Komunita → Funkce. Dotazy agenta a automatizací na člena chodí do schránky (popis přepínače v SettingsAdminFeatureFlagMetadata.ts, v2.65)."
     },
     {
       "id": "ai-obrazovky",
@@ -429,9 +435,11 @@
       "omezeni": [],
       "zdroje": [
         "gh-vydani",
-        "gh-prepinace"
+        "gh-prepinace",
+        "github-twenty-v2-64-1",
+        "gh-lab"
       ],
-      "overeno": "2026-11-13",
+      "overeno": "2026-11-30",
       "temata": [
         "mcp",
         "ai"
@@ -439,7 +447,8 @@
       "hledat": [
         "MCP server",
         "MCP client"
-      ]
+      ],
+      "pozn": "Interní: IS_MCP_SERVERS_ENABLED je od v2.64.1 mezi veřejnými přepínači (Lab); hlídá připojení MCP serverů v nastavení AI i krok „MCP nástroj“ (WorkflowActionFeatureFlags.ts)."
     },
     {
       "id": "automatizace",
@@ -528,16 +537,19 @@
       "od": null,
       "omezeni": [],
       "zdroje": [
-        "gh-vydani"
+        "gh-vydani",
+        "github-twenty-v2-64-1",
+        "gh-pr-31385"
       ],
-      "overeno": "2026-11-18",
+      "overeno": "2026-11-30",
       "temata": [
         "komunikace",
         "ai"
       ],
       "hledat": [
         "Teams"
-      ]
+      ],
+      "pozn": "Interní: v2.64.1 zrušen IS_CHAT_ASSISTANT_RELEASED — chat s asistentem je v aplikaci Teams v kódu, zapíná ho správce volbou „Enable chat“ (výchozí vypnuto). Popis aplikace výrobce (README) uvádí zatím jen přepisy schůzek, proto dál „rozpracováno“."
     },
     {
       "id": "posta-kalendar",
@@ -548,9 +560,11 @@
       "omezeni": [],
       "zdroje": [
         "docs-posta",
-        "docs-server-nastaveni"
+        "docs-server-nastaveni",
+        "gh-pr-31579",
+        "gh-pr-31407"
       ],
-      "overeno": "2026-11-18",
+      "overeno": "2026-11-30",
       "temata": [
         "komunikace"
       ],
@@ -602,14 +616,16 @@
     {
       "id": "nahravani-schuzek",
       "nazev": "Nahrávání a přepis schůzek",
-      "prinos": "Schůzku nahraje asistent, přepis a záznam se uloží přímo ke klientovi.",
+      "prinos": "Schůzku nahraje asistent, přepis a záznam se uloží přímo ke klientovi. Každý si vybere, jestli se nahrávají všechny jeho schůzky, jen interní, jen s klienty, nebo žádné.",
       "stav": "dnes",
       "od": "2.17.0",
       "omezeni": [],
       "zdroje": [
-        "gh-vydani"
+        "gh-vydani",
+        "github-twenty-v2-63-0",
+        "gh-pr-31315"
       ],
-      "overeno": "2026-11-13",
+      "overeno": "2026-11-30",
       "temata": [
         "komunikace",
         "ai"
@@ -622,16 +638,18 @@
     },
     {
       "id": "zapisniky-schuzek",
-      "nazev": "Zápisy schůzek z Fireflies, Fathom, Granola a Teams",
+      "nazev": "Zápisy schůzek z Fireflies, Fathom, Granola, Teams a Google Meet",
       "prinos": "Zápisy a shrnutí z nástroje, který už používáte, se dostanou ke klientovi v CRM.",
       "stav": "dnes",
       "od": "2.7.0",
       "omezeni": [],
       "zdroje": [
         "twenty-vydani",
-        "gh-vydani"
+        "gh-vydani",
+        "github-twenty-v2-61-0",
+        "gh-app-meet"
       ],
-      "overeno": "2026-11-13",
+      "overeno": "2026-11-30",
       "temata": [
         "komunikace",
         "ai"
@@ -640,20 +658,25 @@
         "Fireflies",
         "Fathom",
         "Granola",
-        "transcript"
-      ]
+        "transcript",
+        "Meet"
+      ],
+      "pozn": "Interní: aplikace Meet (Google Meet) od v2.61 — přepisy, poznámky Gemini a videa jen u placených tarifů Google Workspace / Google AI Pro (README). Granola od v2.61 i s vlastním účtem každého člena."
     },
     {
       "id": "linkedin",
       "nazev": "Konverzace z LinkedInu v CRM",
-      "prinos": "Zprávy z LinkedInu se ukládají ke kontaktu a dá se na ně odpovědět z CRM — přes aplikaci výrobce napojenou na službu Unipile.",
+      "prinos": "Zprávy z LinkedInu se ukládají ke kontaktu a dá se na ně odpovědět z CRM — přes placenou aplikaci výrobce napojenou na službu Unipile.",
       "stav": "pripravuje-se",
       "od": null,
       "omezeni": [],
       "zdroje": [
-        "gh-vydani"
+        "gh-vydani",
+        "github-twenty-v2-61-0",
+        "github-twenty-v2-63-0",
+        "gh-app-linkedin"
       ],
-      "overeno": "2026-11-18",
+      "overeno": "2026-11-30",
       "temata": [
         "komunikace",
         "obchod"
@@ -662,8 +685,30 @@
         "LinkedIn",
         "Unipile"
       ],
-      "duvod": "prepinac",
-      "pozn": "Interní: aplikace od v2.54 (čtení), v2.55 historie, v2.56 odpovědi; obrazovka připojení účtu ve v2.57 za přepínačem IS_APP_PREFERENCES_ENABLED; vlastní server potřebuje účet u Unipile a veřejnou adresu."
+      "duvod": "beta",
+      "pozn": "Interní: v2.61 zrušen IS_APP_PREFERENCES_ENABLED, připojení účtu je v Nastavení → Předvolby aplikací pro všechny. Aplikace verze 0.x z obchodu s aplikacemi (ten vedeme jako zkušební provoz); výrobce ji účtuje 7 USD měsíčně za připojený účet (README, v2.63). Vlastní server potřebuje účet u Unipile a veřejnou adresu (SETUP.md)."
+    },
+    {
+      "id": "whatsapp",
+      "nazev": "Konverzace z WhatsAppu v CRM",
+      "prinos": "Zprávy z WhatsAppu se ukládají k osobě podle telefonního čísla a dá se na ně odpovědět z CRM — přes placenou aplikaci výrobce napojenou na službu Unipile.",
+      "stav": "pripravuje-se",
+      "duvod": "beta",
+      "od": null,
+      "omezeni": [],
+      "zdroje": [
+        "github-twenty-v2-63-0",
+        "gh-app-whatsapp"
+      ],
+      "overeno": "2026-11-30",
+      "temata": [
+        "komunikace",
+        "obchod"
+      ],
+      "hledat": [
+        "WhatsApp"
+      ],
+      "pozn": "Interní: aplikace od v2.63 (verze 0.2), připojení QR kódem; z obchodu s aplikacemi (zkušební provoz), 7 USD měsíčně za připojený účet. Výchozí import jen konverzací s lidmi, kteří už v Twenty jsou."
     },
     {
       "id": "emailove-kampane",
@@ -772,7 +817,7 @@
       "zdroje": [
         "twenty-vydani"
       ],
-      "overeno": "2026-11-18",
+      "overeno": "2026-11-30",
       "temata": [
         "data",
         "reporty"
@@ -807,6 +852,56 @@
       ]
     },
     {
+      "id": "souhrnne-sloupce",
+      "nazev": "Sloupce se souhrnem navázaných záznamů",
+      "prinos": "Tabulka klientů ukáže u každého řádku třeba počet otevřených obchodních případů nebo součet jejich hodnoty, aniž by se cokoli přepočítávalo ručně.",
+      "stav": "pripravuje-se",
+      "duvod": "beta",
+      "od": null,
+      "omezeni": [],
+      "zdroje": [
+        "github-twenty-v2-63-0",
+        "gh-pr-31100",
+        "gh-lab"
+      ],
+      "overeno": "2026-11-30",
+      "temata": [
+        "data",
+        "reporty"
+      ],
+      "hledat": [
+        "summary column",
+        "lookup column",
+        "filtered one-to-many",
+        "aggregate"
+      ],
+      "pozn": "Interní: za IS_LOOKUP_COLUMNS_ENABLED, od v2.61 mezi veřejnými přepínači (Lab, „Summary columns“) — zapne správce. Patří sem i sloupec s polem navázaného záznamu přidaný kliknutím v tabulce."
+    },
+    {
+      "id": "vzorce",
+      "nazev": "Počítaná pole (vzorce)",
+      "prinos": "Pole, které si hodnotu spočítá samo z jiných polí záznamu a z navázaných záznamů — třeba marži nebo součet zakázek klienta.",
+      "stav": "pripravuje-se",
+      "duvod": "prepinac",
+      "od": null,
+      "omezeni": [],
+      "zdroje": [
+        "github-twenty-v2-64-1",
+        "github-twenty-v2-65-0",
+        "gh-prepinace"
+      ],
+      "overeno": "2026-11-30",
+      "temata": [
+        "data"
+      ],
+      "hledat": [
+        "formula",
+        "rollup",
+        "expression"
+      ],
+      "pozn": "Interní: IS_FORMULA_FIELD_ENABLED (není mezi veřejnými). v2.63 funkce výrazů, v2.64.1 výpočet na serveru, filtr a řazení, souhrny navázaných záznamů, v2.65 vzorec založí AI chat i MCP."
+    },
+    {
       "id": "rozvrzeni-karty",
       "nazev": "Vlastní rozvržení karty záznamu",
       "prinos": "Kartu klienta, zakázky nebo zařízení si poskládáte ze záložek a částí podle toho, co lidé potřebují vidět.",
@@ -814,9 +909,11 @@
       "od": "2.0.0",
       "omezeni": [],
       "zdroje": [
-        "twenty-vydani"
+        "twenty-vydani",
+        "github-twenty-v2-61-0",
+        "gh-pr-30435"
       ],
-      "overeno": "2026-11-13",
+      "overeno": "2026-11-30",
       "temata": [
         "data",
         "aplikace"
@@ -856,7 +953,7 @@
       "zdroje": [
         "docs-opravneni"
       ],
-      "overeno": "2026-11-18",
+      "overeno": "2026-11-30",
       "temata": [
         "opravneni",
         "bezpecnost"
@@ -878,7 +975,7 @@
       "zdroje": [
         "docs-opravneni"
       ],
-      "overeno": "2026-11-18",
+      "overeno": "2026-11-30",
       "temata": [
         "opravneni",
         "bezpecnost"
@@ -1101,15 +1198,17 @@
       "nazev": "Nástroje jiných systémů v automatizacích",
       "prinos": "Krok automatizace, který zavolá nástroj jiného systému přes MCP.",
       "stav": "pripravuje-se",
-      "duvod": "prepinac",
+      "duvod": "beta",
       "od": null,
       "omezeni": [],
       "zdroje": [
         "github-twenty-v2-58-0",
         "gh-pr-29957",
-        "gh-prepinace"
+        "gh-prepinace",
+        "github-twenty-v2-64-1",
+        "gh-lab"
       ],
-      "overeno": "2026-11-18",
+      "overeno": "2026-11-30",
       "temata": [
         "mcp",
         "automatizace"
@@ -1117,7 +1216,8 @@
       "hledat": [
         "MCP tool workflow step",
         "MCP tool"
-      ]
+      ],
+      "pozn": "Interní: IS_MCP_SERVERS_ENABLED je od v2.64.1 mezi veřejnými přepínači (Lab); hlídá připojení MCP serverů v nastavení AI i krok „MCP nástroj“ (WorkflowActionFeatureFlags.ts)."
     },
     {
       "id": "agent-cte-prilohy",
@@ -1171,15 +1271,17 @@
       "omezeni": [],
       "zdroje": [
         "gh-pr-30252",
-        "gh-prepinace"
+        "gh-prepinace",
+        "gh-pr-31499"
       ],
-      "overeno": "2026-11-13",
+      "overeno": "2026-11-30",
       "temata": [
         "opravneni"
       ],
       "hledat": [
         "access group"
-      ]
+      ],
+      "pozn": "Interní: v2.64.1 zrušeny IS_ACCESS_GROUPS_ENABLED, IS_ROW_LEVEL_PERMISSION_RELATION_HOP_ENABLED a IS_RELATED_RECORD_PATHS_ENABLED — pravidla přes navázaný záznam a sekce „Related records“ v nastavení objektu jsou pro všechny. Jak se nastavují na obrazovce, zatím neověřeno, proto dál „směr“."
     }
   ]
 }

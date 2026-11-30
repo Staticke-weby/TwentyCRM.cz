@@ -3,11 +3,11 @@ title: Pohledy pro každou roli — ať obchodník, dispečer, technik i vedouc�
 description: V Twenty si ze stejných dat každý uloží svou obrazovku — tabulku, nástěnku podle fáze, kalendář po dnech a týdnech nebo seznam pro telefon, s filtry i přes vazby a se seskupením. Co kdo smí vidět, řídí role. Jak to vypadá pro obchod a pro servis.
 vMenu: Pohledy pro každou roli
 poradi: 5
-overeno: 2026-11-18
-verzeTwenty: '2.59'
+overeno: 2026-11-30
+verzeTwenty: '2.65'
 temata: [data, reporty, opravneni]
-funkce: [pohledy, sloupec-z-navazaneho-zaznamu, rozvrzeni-karty, dashboardy, ai-dashboardy, role-opravneni, jen-sve-zaznamy]
-zdroje: [twenty-vydani, twenty-capabilities-filters-and-sorting, twenty-capabilities-calendar-view, twenty-capabilities-record-pages, twenty-capabilities-dashboards, docs-opravneni, twenty-views-pipelines-overview, twenty-capabilities-table-views, twenty-capabilities-kanban-views, twenty-capabilities-navigation]
+funkce: [pohledy, sloupec-z-navazaneho-zaznamu, souhrnne-sloupce, rozvrzeni-karty, dashboardy, ai-dashboardy, role-opravneni, jen-sve-zaznamy]
+zdroje: [twenty-vydani, twenty-capabilities-filters-and-sorting, twenty-capabilities-calendar-view, twenty-capabilities-record-pages, twenty-capabilities-dashboards, docs-opravneni, twenty-views-pipelines-overview, twenty-capabilities-table-views, twenty-capabilities-kanban-views, twenty-capabilities-navigation, gh-pr-30435, gh-pr-31100, github-twenty-v2-61-0, github-twenty-v2-63-0]
 ---
 
 **Pohled v Twenty je uložené nastavení seznamu záznamů: tabulka, nástěnka podle fáze (kanban),
@@ -50,8 +50,10 @@ zakázka je montáž. Řadit jde podle více polí za sebou.
 
 **Údaj klienta přímo v seznamu.** Od verze 2.59 může sloupec ukázat údaj z navázaného záznamu —
 v seznamu obchodních případů třeba IČO nebo segment klienta, bez kopírování do obchodního případu.
-Takový sloupec se nastavuje v definici aplikace nad Twenty, ne kliknutím v pohledu, takže ho
-připraví správce systému.
+Takový sloupec se nastavuje v definici aplikace nad Twenty, takže ho připraví správce systému.
+Od verze 2.63 jde podobné sloupce přidat i kliknutím v tabulce — včetně souhrnu, třeba počtu
+otevřených obchodních případů nebo součtu jejich hodnoty u každého klienta. Je to ale zkušební
+funkce, kterou si správce musí zapnout, a výrobce ji ještě nevydal jako hotovou.
 
 **Uložení a viditelnost.** Pohled se uloží pod názvem a ikonou a je vidět buď celé firmě, nebo
 jen autorovi. Oblíbené pohledy si každý připne nahoru do menu pro sebe; sdílenou část menu jde
@@ -61,8 +63,9 @@ skrytý pohled jen zmizí z nabídky, záznamy chrání role.
 **Karta záznamu.** Kartu každého typu záznamu si rozvrhnete do záložek a poskládáte z částí:
 pole, související záznamy (jako tabulka, nástěnka, kalendář nebo seskupená tabulka), záznamy
 přes dvě vazby, e-maily, kalendář, časová osa, úkoly, poznámky, soubory, grafy, vložená stránka
-a od verze 2.38.1 i text se společnými pokyny pro tým. Rozvržení platí pro všechny záznamy daného
-typu.
+a od verze 2.38.1 i text se společnými pokyny pro tým. Tabulce souvisejících záznamů jde od verze
+2.61 nastavit filtr a řazení — karta klienta tak ukáže jen jeho otevřené obchodní případy, největší
+nahoře, a karta zařízení jen nevyřízené zakázky. Rozvržení platí pro všechny záznamy daného typu.
 
 **Role.** Role určuje, které typy záznamů a která pole kdo vidí, upravuje a maže; pole jde
 i úplně skrýt. Tvrdé omezení „každý vidí jen své záznamy" patří do tarifu **Organization** —

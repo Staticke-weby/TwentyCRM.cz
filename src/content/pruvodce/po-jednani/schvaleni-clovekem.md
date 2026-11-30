@@ -3,11 +3,11 @@ title: Schválení člověkem — proč AI agent v CRM nic neodešle sám
 description: AI v Twenty připraví e-mail, úkol nebo shrnutí, ale ven nic nepošle bez člověka. Jak to dnes zajišťují koncepty e-mailů, role a označení akcí — a co se připravuje, aby se agent mohl zeptat a počkat na schválení přímo v Twenty.
 vMenu: Schválení člověkem
 poradi: 4
-overeno: 2026-11-13
-verzeTwenty: '2.58'
+overeno: 2026-11-30
+verzeTwenty: '2.65'
 temata: [ai, agenti, automatizace, bezpecnost]
 funkce: [koncept-emailu, ai-krok-automatizace, role-opravneni, mcp-oznaceni-akci, automatizace, kontrola-dat, schvaleni-clovekem, ada-tymova-schranka]
-zdroje: [docs-akce, docs-spoustece, twenty-capabilities-permissions-access-control, gh-pr-20672, github-twenty-v2-46-0, github-twenty-v2-56-0, gh-prepinace, github-twenty-v2-47-0]
+zdroje: [docs-akce, docs-spoustece, twenty-capabilities-permissions-access-control, gh-pr-20672, github-twenty-v2-46-0, github-twenty-v2-56-0, gh-prepinace, github-twenty-v2-47-0, github-twenty-v2-61-0, gh-lab]
 ---
 
 **AI v Twenty pracuje jako asistent, ne jako odesílatel: e-mail klientovi uloží do konceptů,
@@ -56,8 +56,8 @@ role pro AI [samostatná stránka](https://docs.twenty.com/cs/user-guide/ai/capa
 
 Ve verzi 2.46 výrobce ohlásil, že agenti a automatizace budou moci **navrhnout akci ke schválení**
 a krok AI agenta **položit otázku člověku** — dotaz přijde do týmové schránky v Twenty a agent
-pokračuje až po odpovědi. Ve verzi 2.47 se tahle část schovala za přepínač týmové schránky, který
-je v kódu i v listopadu 2026. Patří k tomu i **Ada**, AI kolegyně, které kolega v konverzaci předá
+pokračuje až po odpovědi. Ve verzi 2.47 se tahle část schovala za přepínač týmové schránky; od
+verze 2.61 si ji správce může zapnout mezi zkušebními funkcemi, hotová ale zatím není. Patří k tomu i **Ada**, AI kolegyně, které kolega v konverzaci předá
 úkol jako člověku (víc v článku [Ada — AI kolegyně](/twenty/ai-agenti/ada-ai-kolegyne/)).
 
 Až se to zpřístupní, schválení proběhne přímo v Twenty, bez přepínání do pošty. Termín výrobce
@@ -100,8 +100,8 @@ automatizace se zaznamenává po krocích, takže se dá dohledat, co a kdy prob
 
 ### Kdy bude schvalování přímo v Twenty?
 
-Výrobce termín neuvádí. Funkce je ve vývoji za přepínačem; stav sledujeme u každého vydání
-a ukazuje ho přehled níže.
+Výrobce termín neuvádí. Funkce je ve zkušebním provozu, který si správce může zapnout na zkoušku;
+stav sledujeme u každého vydání a ukazuje ho přehled níže.
 
 ### Nezdržuje schvalování práci?
 
